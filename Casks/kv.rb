@@ -3,24 +3,23 @@ cask "kv" do
   version "0.4.0"
 
   on_macos do
-    on_intel do
-      sha256 "7c39edbfc924f82994ac8fac8477c55109c8c5454553dc699a3ec4e8e1432934"
-      url "https://github.com/tamnd/kv/releases/download/v#{version}/kv_#{version}_darwin_amd64.tar.gz"
-    end
     on_arm do
       sha256 "56a167d705aa66ead16a28f1e1a04373d04e21c0a93ec3716fbbdd74ed57f701"
       url "https://github.com/tamnd/kv/releases/download/v#{version}/kv_#{version}_darwin_arm64.tar.gz"
     end
-  end
-
-  on_linux do
     on_intel do
-      sha256 "07d051bf5489e8a20a4df5e45a9bb8c1a5d7cad89b4a4d8a9d5df554cd835eb2"
-      url "https://github.com/tamnd/kv/releases/download/v#{version}/kv_#{version}_linux_amd64.tar.gz"
+      sha256 "7c39edbfc924f82994ac8fac8477c55109c8c5454553dc699a3ec4e8e1432934"
+      url "https://github.com/tamnd/kv/releases/download/v#{version}/kv_#{version}_darwin_amd64.tar.gz"
     end
+  end
+  on_linux do
     on_arm do
       sha256 "78050a8b964885871c1446f782a4e15ddc0d2e24b0103d2d7e209be74639e51e"
       url "https://github.com/tamnd/kv/releases/download/v#{version}/kv_#{version}_linux_arm64.tar.gz"
+    end
+    on_intel do
+      sha256 "07d051bf5489e8a20a4df5e45a9bb8c1a5d7cad89b4a4d8a9d5df554cd835eb2"
+      url "https://github.com/tamnd/kv/releases/download/v#{version}/kv_#{version}_linux_amd64.tar.gz"
     end
   end
 
@@ -34,6 +33,5 @@ cask "kv" do
 
   binary "kv"
 
-  # No zap stanza required
-
+  zap :not_required
 end
