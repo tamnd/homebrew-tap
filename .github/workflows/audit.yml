@@ -48,6 +48,8 @@ jobs:
           export PATH="$PATH:/home/linuxbrew/.linuxbrew/bin"
           mkdir -p "$(brew --repository)/Library/Taps/tamnd"
           ln -s "$GITHUB_WORKSPACE" "$(brew --repository)/Library/Taps/tamnd/homebrew-tap"
+          # New versions of Homebrew load a formula only from a trusted tap.
+          if brew commands --quiet | grep -qx trust; then brew trust tamnd/tap; fi
 
       - name: brew audit
         run: brew audit --formula tamnd/tap/zan
