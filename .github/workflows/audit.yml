@@ -31,3 +31,33 @@ jobs:
 
       - name: brew audit
         run: brew audit --tap tamnd/tap --cask
+
+  # Install the zan formula from its release and run its test block.
+  formula:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-latest, ubuntu-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Tap this repository
+        run: |
+          [ -x "$(command -v brew)" ] || echo /home/linuxbrew/.linuxbrew/bin >> "$GITHUB_PATH"
+          export PATH="$PATH:/home/linuxbrew/.linuxbrew/bin"
+          mkdir -p "$(brew --repository)/Library/Taps/tamnd"
+          ln -s "$GITHUB_WORKSPACE" "$(brew --repository)/Library/Taps/tamnd/homebrew-tap"
+
+      - name: brew audit
+        run: brew audit --formula tamnd/tap/zan
+
+      - name: Install and test zan
+        run: |
+          brew install --formula tamnd/tap/zan
+          brew test tamnd/tap/zan
+          zan --version
+          zan new hello
+          cd hello
+          lake build
+          lake exe hello
