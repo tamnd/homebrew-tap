@@ -1,7 +1,6 @@
 class Zan < Formula
   desc "Install Lean 4, manage its versions and get Mathlib ready to use"
   homepage "https://zan.tamnd.com"
-  version "0.0.3"
   license any_of: ["MIT", "Apache-2.0"]
 
   livecheck do
