@@ -1,7 +1,7 @@
 class Zan < Formula
   desc "Install Lean 4, manage its versions and get Mathlib ready to use"
   homepage "https://zan.tamnd.com"
-  license any_of: ["MIT", "Apache-2.0"]
+  license "Apache-2.0"
 
   livecheck do
     url :stable
@@ -10,23 +10,23 @@ class Zan < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/tamnd/zan/releases/download/v0.0.5/zan-aarch64-apple-darwin.tar.gz"
-      sha256 "325d2ffdfe89729a93d366a2997986a0c460847ba43cb367c38279d9077c1220"
+      url "https://github.com/tamnd/zan/releases/download/v0.0.6/zan-aarch64-apple-darwin.tar.gz"
+      sha256 "8a03da8a0980402773ae5d8f7158b777896f6262c2b4ea8dc0c68d67f96151d0"
     end
     on_intel do
-      url "https://github.com/tamnd/zan/releases/download/v0.0.5/zan-x86_64-apple-darwin.tar.gz"
-      sha256 "ef977cc9e29b3df88b9c879286ba4ea30dcb95770c2096b01bd1c24bbf3783e9"
+      url "https://github.com/tamnd/zan/releases/download/v0.0.6/zan-x86_64-apple-darwin.tar.gz"
+      sha256 "daaeacecf6a1c31a3a9182f341249016208ea72e4593faae4bfe55fd9794fb8f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/tamnd/zan/releases/download/v0.0.5/zan-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "935121f9f1b816f5fecd480c472b0768b34b4209fec4cd50c9f23c366240771b"
+      url "https://github.com/tamnd/zan/releases/download/v0.0.6/zan-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "ae9faa6c91845777efa1f142234d126f8a7b81a6e19961ec4f83c2c652aef193"
     end
     on_intel do
-      url "https://github.com/tamnd/zan/releases/download/v0.0.5/zan-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "8f76e46498ada5476e28873b6b65c6ac6c8f80bd48c1f1f94df679d18f44de29"
+      url "https://github.com/tamnd/zan/releases/download/v0.0.6/zan-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "057fd95cae07a83ebd1a6439a5311032123e7d1861e9639dec3e11643587d0ac"
     end
   end
 
