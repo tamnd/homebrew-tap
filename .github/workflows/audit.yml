@@ -49,7 +49,7 @@ jobs:
           mkdir -p "$(brew --repository)/Library/Taps/tamnd"
           ln -s "$GITHUB_WORKSPACE" "$(brew --repository)/Library/Taps/tamnd/homebrew-tap"
           # New versions of Homebrew load a formula only from a trusted tap.
-          if brew commands --quiet | grep -qx trust; then brew trust tamnd/tap; fi
+          if brew help trust >/dev/null 2>&1; then brew trust tamnd/tap; fi
 
       - name: brew audit
         run: brew audit --formula tamnd/tap/zan
