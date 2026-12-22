@@ -15,7 +15,6 @@ class Zan < Formula
     end
     on_intel do
       url "https://github.com/tamnd/zan/releases/download/v0.0.3/zan-x86_64-apple-darwin.tar.gz"
-      version "0.0.3"
       sha256 "42f0a60fe5c11f586563fbd787e3ab922529cdb498be4b3df9edf85d916847df"
     end
   end
@@ -27,7 +26,6 @@ class Zan < Formula
     end
     on_intel do
       url "https://github.com/tamnd/zan/releases/download/v0.0.3/zan-x86_64-unknown-linux-musl.tar.gz"
-      version "0.0.3"
       sha256 "b9bb7fdc4d2058bc60706521e6be57cc05f4ea41b594d45ed8eb4026aa6966aa"
     end
   end
