@@ -10,23 +10,23 @@ class Zan < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/tamnd/zan/releases/download/v0.0.11/zan-aarch64-apple-darwin.tar.gz"
-      sha256 "88122462f6499e397dd8e9ea57a50d90e22436d7442252408ec2f42955bb73c9"
+      url "https://github.com/tamnd/zan/releases/download/v0.0.12/zan-aarch64-apple-darwin.tar.gz"
+      sha256 "9e1d651170c9bbcb946ebb22099ac7d6f509bb25bfa2644bd465e0b45b240b6d"
     end
     on_intel do
-      url "https://github.com/tamnd/zan/releases/download/v0.0.11/zan-x86_64-apple-darwin.tar.gz"
-      sha256 "4a300aa185015106299f1593c41db5bd2e5efeeba7dced7e171d1aa812bb1b3c"
+      url "https://github.com/tamnd/zan/releases/download/v0.0.12/zan-x86_64-apple-darwin.tar.gz"
+      sha256 "ab87e7a0e14074473c4e4379be7f3b5c79b8a230903507ed426acfef4b6d72e3"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/tamnd/zan/releases/download/v0.0.11/zan-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "9b7c5a075cbeabf8234eb8f6b01b9d04471ba3538f5979db3d37ac3849965dc2"
+      url "https://github.com/tamnd/zan/releases/download/v0.0.12/zan-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "8c6db3b1b859952bdc50c335f9e08edb6c09bc179ae6c67ecd4278d226d6e7c2"
     end
     on_intel do
-      url "https://github.com/tamnd/zan/releases/download/v0.0.11/zan-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "b4b171208939fb4bb732fb86f898b9acc1da0f279c8cab593fc5adff2fa503a8"
+      url "https://github.com/tamnd/zan/releases/download/v0.0.12/zan-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "8bc971d7e32ed75eb7c208200f842f4c14e1394057ba48a7482010cc3a554330"
     end
   end
 
