@@ -3,29 +3,28 @@ cask "ccrawl" do
   version "0.10.2"
 
   on_macos do
-    on_intel do
-      sha256 "525091b7ec3f0d99ca8d1e38effa947072b2a4b91eabc32753171de47a8f9f43"
-      url "https://github.com/tamnd/ccrawl-cli/releases/download/v#{version}/ccrawl_#{version}_darwin_amd64.tar.gz"
-    end
     on_arm do
       sha256 "a045291623f549b4c0023af7b3ba1d61076fe1718cf015a4186ffaf9bb13c816"
       url "https://github.com/tamnd/ccrawl-cli/releases/download/v#{version}/ccrawl_#{version}_darwin_arm64.tar.gz"
     end
-  end
-
-  on_linux do
     on_intel do
-      sha256 "0738d9ff045e6c07eebc1b6090f9bd69e6d160a1d656ff207f0f52bc329d69b2"
-      url "https://github.com/tamnd/ccrawl-cli/releases/download/v#{version}/ccrawl_#{version}_linux_amd64.tar.gz"
+      sha256 "525091b7ec3f0d99ca8d1e38effa947072b2a4b91eabc32753171de47a8f9f43"
+      url "https://github.com/tamnd/ccrawl-cli/releases/download/v#{version}/ccrawl_#{version}_darwin_amd64.tar.gz"
     end
+  end
+  on_linux do
     on_arm do
       sha256 "2f5f60d77d7655617233ee7baffdd0ff272a59c284bd7e34b05c968896d9d97c"
       url "https://github.com/tamnd/ccrawl-cli/releases/download/v#{version}/ccrawl_#{version}_linux_arm64.tar.gz"
     end
+    on_intel do
+      sha256 "0738d9ff045e6c07eebc1b6090f9bd69e6d160a1d656ff207f0f52bc329d69b2"
+      url "https://github.com/tamnd/ccrawl-cli/releases/download/v#{version}/ccrawl_#{version}_linux_amd64.tar.gz"
+    end
   end
 
   name "ccrawl"
-  desc "A fast, friendly command line for Common Crawl"
+  desc "Fast, friendly command-line tool for Common Crawl"
   homepage "https://github.com/tamnd/ccrawl-cli"
 
   livecheck do
@@ -34,6 +33,5 @@ cask "ccrawl" do
 
   binary "ccrawl"
 
-  # No zap stanza required
-
+  zap :not_required
 end
